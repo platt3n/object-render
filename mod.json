@@ -1,0 +1,27 @@
+{
+	"geode": "5.9.0",
+	"gd": {
+		"win": "2.2081"
+	},
+	"id": "platt3n.object-render",
+	"name": "Object Render",
+	"version": "v1.0.0",
+	"developer": "Platt3n",
+	"description": "Render selected editor objects to a PNG with a transparent background.",
+	"links": {
+		"source": "https://github.com/platt3n/object-render"
+	},
+	"dependencies": {
+		"geode.node-ids": ">=v1.23.3"
+	},
+	"settings": {
+		"preview-max-px": {
+			"name": "Preview resolution cap",
+			"description": "Largest live preview render, in pixels per side. Lower values reduce editor lag while adjusting sliders. Saved renders are never capped by this.",
+			"type": "int",
+			"default": 1024,
+			"min": 256,
+			"max": 4096
+		}
+	}
+}
