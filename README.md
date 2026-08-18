@@ -46,6 +46,12 @@ therefore:   a  = 1 - (Cw - Cb),  C = Cb / a
 with alpha raised to the brightest channel of `Cb` afterwards, so additively-blended glow
 does not clip and lose the shape of its core.
 
+## Installing
+
+Grab `platt3n.object-render.geode` from the
+[latest release](https://github.com/platt3n/object-render/releases/latest) and drop it into
+your `Geometry Dash/geode/mods/` folder, then restart the game.
+
 ## Licence
 
-See [LICENSE](LICENSE).
+[MIT](LICENSE) — do whatever you like with it.
